@@ -1,0 +1,4 @@
+node_modules/
+leveldb-data/
+.env
+.DS_Store
